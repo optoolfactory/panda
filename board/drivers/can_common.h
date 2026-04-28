@@ -13,6 +13,9 @@ uint32_t wake_on_can_cnt = 0U;
 bool ignition_can = false;
 uint32_t ignition_can_cnt = 0U;
 
+bool wake_can_rate = false;
+uint32_t wake_can_rate_cnt = 0U;
+
 bool can_silent = true;
 bool can_loopback = false;
 
